@@ -10,3 +10,23 @@ md à chaque veille. -->
 **Pourquoi c'est utile pour un développeur web** : <!-- une phrase.-->
 **Ce que je veais faire ou vérifier** : <!-- une action conrète (réglage, habitude, lecture). -->
 
+## 13/11/2026 -- CSS Baseline 
+
+- **Source** : [CSS baseline : Baseline compatibility](https://developer.mozilla.org/en-US/docs/Glossary/Baseline/Compatibility)
+-- MDN
+**Ce que j'ai appris** : En résumé, Baseline vous indique les différentes fonctionnalités prises en charge par les différents navigateurs. Cependant, il ne vous permet pas de savoir si ces fonctionnalités sont compatibles avec :
+==> Les appareils plus anciens et les anciennes versions des navigateurs.
+
+==> Les navigateurs qui ne sont pas couverts par la définition de Baseline, tels que les navigateurs intégrés aux systèmes d’exploitation (WebViews).
+
+==> Les technologies d’assistance, comme les lecteurs d’écran.
+
+Chaque fonctionnalité est associée à un niveau de disponibilité :
+
+Largement disponible (Widely Available) : ces fonctionnalités bénéficient d’un historique de prise en charge cohérent dans chacun des navigateurs Baseline depuis au moins 2,5 ans.
+
+Nouvellement disponible (Newly Available) : ces fonctionnalités fonctionnent dans au moins la dernière version stable de chacun des navigateurs Baseline, mais peuvent ne pas être compatibles avec les anciens navigateurs et appareils.
+
+**Pourquoi c'est utile pour un développeur web** : Baseline identifie la disponibilité des fonctionnalités de la plateforme Web dans les principaux navigateurs, notamment les API, les propriétés CSS et la syntaxe JavaScript.
+
+**Ce que je veais faire ou vérifier** : continuer a me renseigner sur la baseline accessibilty 
