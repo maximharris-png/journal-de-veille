@@ -30,3 +30,9 @@ Nouvellement disponible (Newly Available) : ces fonctionnalités fonctionnent da
 **Pourquoi c'est utile pour un développeur web** : Baseline identifie la disponibilité des fonctionnalités de la plateforme Web dans les principaux navigateurs, notamment les API, les propriétés CSS et la syntaxe JavaScript.
 
 **Ce que je veais faire ou vérifier** : continuer a me renseigner sur la baseline accessibilty 
+
+## 20/11/2026 -- Specifying JavaScript
+
+- **Source** : [Specifying JavaScript ==> Await Dictionary](https://tc39.es/)
+-- MDN
+**Ce que j'ai appris** : le TC39 est le comité technique d’Ecma International qui fait évoluer ECMAScript ; une proposition passe par des étapes (stages) de 0 à 4 ; au stage 4, elle est terminée et entre dans la norme de l’année. toSorted vient de Change Array by Copy, année de publication prévue 2023 (liste vérifiée le 10/11/2026), avec toReversed, toSpliced et with.
