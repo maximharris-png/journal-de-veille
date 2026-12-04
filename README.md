@@ -44,3 +44,29 @@ Nouvellement disponible (Newly Available) : ces fonctionnalités fonctionnent da
 **Ce que j'ai appris** :  une injection, c’est une donnée envoyée par l’utilisateur qui est interprétée comme une commande (SQL, système, HTML ou JavaScript) ; le XSS en est une forme, dans le navigateur.
 **Pourquoi c'est utile pour un développeur web** : <!-- une phrase.-->
 **Ce que je veais faire ou vérifier** : Utilisez toujours des guillemets doubles (") ou simples (') pour les attributs HTML. N’insérez pas de code, d’identifiants ou d’expressions non fiables. Si vous utilisez JSON (JavaScript Object Notation), vérifiez que l’en-tête Content-Type est bien défini sur application/json et non sur text/html afin de prévenir les attaques XSS.
+
+## 04/12/2026 -- HTML5 Security Cheat Sheet
+
+- **Source** : [HTML5 Security Cheat Sheet Sheet](https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html#html5-security-cheat-sheet)
+- CNIL
+**Ce que j'ai appris** :  Messagerie Web (également appelée messagerie inter-domaines ou Cross-Domain Messaging)
+La messagerie Web permet d'échanger des messages entre des documents provenant de domaines différents, par exemple entre un document HTML et un fichier JavaScript.
+ne pas y ranger d’informations sensibles ni d’identifiant de session (Do not store session identifiers in local storage) ; une seule faille XSS permet de lire tout son contenu, et aussi d’y écrire : ne pas considérer ce qu’on y relit comme fiable (à rappeler en semaine 10, quand les favoris seront relus depuis le navigateur) ; préférer sessionStorage si la persistance n’est pas nécessaire.
+
+Important :
+
+Une simple faille dans votre code peut permettre à un attaquant d'accéder facilement à votre page. Il est donc essentiel de toujours vérifier et sécuriser votre code avant sa mise en production.
+
+**Pourquoi c'est utile pour un développeur web** : Les navigateurs actuels autorisent l'utilisation d'URL provenant de domaines différents. Ce comportement peut entraîner des risques d'injection de code par un attaquant distant.
+Soyez particulièrement vigilant lors de l'utilisation d'URL absolues.
+
+**Ce que je veais faire ou vérifier** : Partage des ressources entre origines (CORS – Cross-Origin Resource Sharing)
+Valider les URL transmises à la méthode XMLHttpRequest.open.
+
+Recommandations :
+
+Toujours vérifier l'attribut origin afin de s'assurer que le message ne provient pas d'une source inconnue.
+Utiliser postMessage avec une origine spécifique plutôt que "*" afin de sécuriser la communication et d'éviter l'envoi de données à un destinataire non autorisé.
+Vérifier que l'origine correspond bien au nom de domaine pleinement qualifié (FQDN – Fully Qualified Domain Name).
+Utiliser la méthode textContent pour attribuer une valeur à un élément HTML.
+
