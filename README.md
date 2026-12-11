@@ -70,3 +70,11 @@ Utiliser postMessage avec une origine spécifique plutôt que "*" afin de sécur
 Vérifier que l'origine correspond bien au nom de domaine pleinement qualifié (FQDN – Fully Qualified Domain Name).
 Utiliser la méthode textContent pour attribuer une valeur à un élément HTML.
 
+## 11/12/2026 -- les avis de sécurité du CERT-FR.
+
+- **Source** : [Multiples vulnérabilités dans Microsoft Edge](https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1697/)
+- CERT-FR
+**Ce que j'ai appris** :
+date de premier et denèire version publier ==> 9 décembre 2026
+==> les sytèmes affectés : Microsoft Edge versions antérieures à 156.0.4314.127 et Microsoft Edge versions antérieures à 158.0.4370.61
+**Pourquoi c'est utile pour un développeur web** : lires et verfiéfier pour être au courant des nouvelles vunrabilités; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (si'il y en un)
